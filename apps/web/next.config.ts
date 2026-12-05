@@ -57,14 +57,9 @@ const nextConfig: NextConfig = {
   },
   images: {
     // Uploaded attachments are served from this app's own origin
-    // (/api/files/<key>, streamed out of R2) rather than Vercel Blob's
-    // public host, so the `*.public.blob.vercel-storage.com` pattern is gone;
-    // a same-origin path needs no remote pattern.
-    remotePatterns: [
-      {
-        hostname: "avatar.vercel.sh",
-      },
-    ],
+    // (/api/files/<key>, streamed out of R2), and a same-origin path needs
+    // no remote pattern: the app loads no image from another host.
+    remotePatterns: [],
   },
   logging: {
     fetches: {
