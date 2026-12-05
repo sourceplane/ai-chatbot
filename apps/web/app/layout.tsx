@@ -9,7 +9,7 @@ import "./globals.css";
 import { SessionProvider } from "next-auth/react";
 
 // The Open Graph and Twitter images are absolute URLs, which Next resolves
-// against `metadataBase`. Upstream's was its own demo (chat.vercel.ai); here
+// against `metadataBase`. Upstream's was its own demo's origin; here
 // it is the product's public origin, baked in at build: the environment's
 // SITE_URL when one is set (a custom domain), else its workers.dev URL
 // (component.yaml's buildCommand). A local build has neither.
