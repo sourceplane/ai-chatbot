@@ -1,5 +1,11 @@
 # ai-chatbot
 
+<!-- orunbase:about:start -->
+> **An [Orunbase](https://orunbase.com) baseline.** Orunbase is the foundation for your software factory. Each baseline is a well-architected starting point for one stack and its business logic. Its standards, guardrails and pipelines are written down as intent with [orun](https://github.com/sourceplane/orun), platform discipline as code. Coding agents do their best work with full context and clear guardrails, so here they get both and move freely within your platform's standards.
+>
+> **[Build ai-chatbot on Orunbase →](https://orunbase.com/baselines/ai-chatbot/)** · [Browse all baselines](https://orunbase.com/baselines/) · [orun docs](https://orun.dev/)
+<!-- orunbase:about:end -->
+
 Vercel's [Next.js AI Chatbot](https://github.com/vercel/ai-chatbot) — AI
 SDK 7 streaming chat with tools and artifacts, Auth.js with a guest flow,
 Drizzle over Postgres, image attachments — running on **Cloudflare Workers +
